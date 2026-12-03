@@ -23,7 +23,8 @@ Segments the customers of a UK online retailer by purchasing behaviour (recency,
 ## Run it
 
 ```bash
-python -m venv .venv && source .venv/bin/activate
+python python -m venv customer_segmentation_venv 
+.\customer_segmentation_venv\Scripts\activate
 pip install -r requirements.txt
 # place the raw CSV at data/raw/data.csv (see data/README.md)
 python run_pipeline.py
