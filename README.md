@@ -4,7 +4,10 @@ Segments the customers of a UK online retailer by purchasing behaviour (recency,
 
 **Dataset:** UCI Online Retail, 541,909 invoice lines, Dec 2010 - Dec 2011 (see [data/README.md](data/README.md)).
 
+
 ![Customer segments: spend vs frequency (log scales)](visuals/customer_clusters_2d.png)
+
+
 
 ## Key findings
 
