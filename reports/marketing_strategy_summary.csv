@@ -1,0 +1,10 @@
+Segment_Name,Marketing_Strategy,Customer_Count,Avg_Spend,Avg_Frequency,Avg_Recency
+High-Value Customers,Discount Campaigns and Product Bundles,67,525.6155223880596,3.8507462686567164,11.701492537313433
+High-Value Customers,Reactivation and Personalized Promotions,66,5251.462424242424,6.575757575757576,141.03030303030303
+High-Value Customers,Upselling and Loyalty Programs,68,4120.69205882353,1.9558823529411764,15.941176470588236
+High-Value Customers,VIP Rewards and Exclusive Offers,1440,4785.000403472222,9.165277777777778,22.8
+High-Value Customers,Welcome and Second-Purchase Nurture,27,488.57037037037037,2.0,4.111111111111111
+Lower-Value Customers,Discount Campaigns and Product Bundles,218,454.66518807339446,3.334862385321101,99.30733944954129
+Lower-Value Customers,Reactivation and Personalized Promotions,1291,500.01842835011615,1.4980635166537568,220.85050348567003
+Lower-Value Customers,Upselling and Loyalty Programs,292,1043.1985958904108,2.1301369863013697,56.5
+Lower-Value Customers,Welcome and Second-Purchase Nurture,869,313.3973544303797,1.3486766398158803,41.7813578826237
